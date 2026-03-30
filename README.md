@@ -45,11 +45,12 @@ uv run main.py task3_ssm --mode evaluate
 uv run main.py task3_bilstm --mode evaluate
 ```
 
-If a Task 3 checkpoint path is missing locally, the pipeline now auto-downloads the checkpoint from Hugging Face.
+If a checkpoint path is missing locally (Task 1/Task 2/Task 3), the pipeline now auto-downloads the checkpoint from Hugging Face.
 Default repo: `k040902/inlp-task3-models`.
 You can override the repo with:
 
 ```bash
+export ASSIGNMENT3_CHECKPOINT_REPO_ID=<your-hf-repo>
 export TASK3_CHECKPOINT_REPO_ID=<your-hf-repo>
 ```
 

@@ -11,7 +11,7 @@ from src.common.io import read_text, write_json, write_text
 from src.common.metrics import perplexity_from_loss
 from src.common.plotting import plot_losses
 from src.common.text import WordVocab, build_word_vocab, simple_word_tokenize
-from src.utils.checkpoints import load_checkpoint, save_checkpoint
+from src.utils.checkpoints import load_checkpoint, resolve_checkpoint_path, save_checkpoint
 
 
 def _to_sequences(ids: list[int], seq_len: int, stride: int = 1):
@@ -284,6 +284,13 @@ def save_lm_eval(
         fp.write("task2 evaluation complete\n")
 
 
-def load_trained_checkpoint(model: nn.Module, path: str, lr: float, device: str) -> None:
+def load_trained_checkpoint(
+    model: nn.Module,
+    path: str,
+    lr: float,
+    device: str,
+    checkpoint_cfg: dict | None = None,
+) -> None:
     opt = torch.optim.Adam(model.parameters(), lr=lr)
-    load_checkpoint(path, model, optimizer=opt, device=device)
+    resolved_path = resolve_checkpoint_path(path, checkpoint_cfg)
+    load_checkpoint(resolved_path, model, optimizer=opt, device=device)

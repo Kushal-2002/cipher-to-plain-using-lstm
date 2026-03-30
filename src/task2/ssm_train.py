@@ -117,7 +117,13 @@ def main(config_path: str, mode: str) -> None:
         stage_bar.set_postfix(step="train_done")
 
     if mode in {"evaluate", "both"}:
-        load_trained_checkpoint(model, out_cfg["checkpoint_path"], train_cfg["lr"], device)
+        load_trained_checkpoint(
+            model,
+            out_cfg["checkpoint_path"],
+            train_cfg["lr"],
+            device,
+            checkpoint_cfg=out_cfg,
+        )
         model.to(device)
 
         val_loss = eval_lm_loss(

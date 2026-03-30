@@ -13,7 +13,7 @@ from src.common.io import read_text, write_json, write_text
 from src.common.metrics import char_accuracy, levenshtein, word_accuracy
 from src.common.plotting import plot_losses
 from src.common.text import CharVocab, TokenVocab, build_char_vocab, build_token_vocab, chunk_sequence, parse_cipher_tokens
-from src.utils.checkpoints import load_checkpoint, save_checkpoint
+from src.utils.checkpoints import load_checkpoint, resolve_checkpoint_path, save_checkpoint
 from src.utils.hf_wandb import finish_wandb, init_wandb, log_wandb
 
 
@@ -317,7 +317,8 @@ def run_task1(
 
     if mode in {"evaluate", "both"}:
         opt = torch.optim.Adam(model.parameters(), lr=train_cfg["lr"])
-        load_checkpoint(out_cfg["checkpoint_path"], model, optimizer=opt, device=device)
+        checkpoint_path = resolve_checkpoint_path(out_cfg["checkpoint_path"], out_cfg)
+        load_checkpoint(checkpoint_path, model, optimizer=opt, device=device)
         model.to(device)
 
         # Use overlapping majority-vote inference if infer_stride is configured
