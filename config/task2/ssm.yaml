@@ -1,0 +1,39 @@
+seed: 42
+device: auto
+
+data:
+  plain_path: data/plain.txt
+  seq_len: 32
+  window_stride: 16
+  train_split: 0.9
+  min_freq: 3
+  max_vocab_size: 30000
+
+model:
+  emb_dim: 128
+  state_dim: 128 #256
+  num_layers: 1 #2
+
+train:
+  batch_size: 64
+  epochs: 20
+  lr: 0.0005 #0.001
+  weight_decay: 0.01
+  grad_clip: 1.0
+  patience: 3
+  num_workers: 0
+  show_batch_progress: true
+
+wandb:
+  enabled: false
+  project: inlp-assignment3
+  run_name: task2-ssm
+  entity: null
+  mode: online
+
+outputs:
+  checkpoint_path: checkpoints/task2_ssm.pt
+  log_path: outputs/logs/task2_ssm.log
+  plot_path: outputs/plots/task2_ssm_loss.png
+  result_txt_path: outputs/results/task2_ssm.txt
+  metric_json_path: outputs/results/task2_ssm_metrics.json

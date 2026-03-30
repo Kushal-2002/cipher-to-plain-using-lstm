@@ -1,0 +1,9 @@
+[TARGET TOKENS]
+a bosom and in his minds eye the clothes drop away and he sees her as she really is and that is the way i first saw her when my uncle brought
+
+[PRED TOKENS]
+to <unk> him in his face of his <unk> coat <unk> and she described herself and that it was clear that thats the time i never saw them in the first of
+
+[METRICS]
+val_loss: 5.313462522294786
+perplexity: 203.05208496109583

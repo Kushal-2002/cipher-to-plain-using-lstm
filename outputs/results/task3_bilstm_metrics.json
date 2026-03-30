@@ -1,0 +1,98 @@
+{
+  "cipher_01.txt": {
+    "decryption_only": {
+      "char_accuracy": 0.5117303283648981,
+      "word_accuracy": 0.21905709980206414,
+      "levenshtein": 5254,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5694214,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.052740393526759716,
+      "rouge_l": 0.187,
+      "perplexity": 15.507212582230396
+    },
+    "decryption_plus_lm": {
+      "char_accuracy": 0.07336172300149936,
+      "word_accuracy": 0.21915166349283383,
+      "levenshtein": 5387,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5691742,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.05721988420777883,
+      "rouge_l": 0.18949999999999997,
+      "perplexity": 15.819108033152402
+    }
+  },
+  "cipher_02.txt": {
+    "decryption_only": {
+      "char_accuracy": 0.4266599393700342,
+      "word_accuracy": 0.12271179505782533,
+      "levenshtein": 5979,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5694214,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.01373767356725472,
+      "rouge_l": 0.101,
+      "perplexity": 11.581025579858103
+    },
+    "decryption_plus_lm": {
+      "char_accuracy": 0.07006231911426927,
+      "word_accuracy": 0.1227769813466332,
+      "levenshtein": 6067,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5692475,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.014566373717261884,
+      "rouge_l": 0.1035,
+      "perplexity": 12.9415730160854
+    }
+  },
+  "cipher_03.txt": {
+    "decryption_only": {
+      "char_accuracy": 0.37349597328094797,
+      "word_accuracy": 0.07481912121541263,
+      "levenshtein": 6456,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5694214,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.009613275016459377,
+      "rouge_l": 0.0655,
+      "perplexity": 6.802890302874015
+    },
+    "decryption_plus_lm": {
+      "char_accuracy": 0.06785914853155148,
+      "word_accuracy": 0.07484881823484675,
+      "levenshtein": 6510,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5692777,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.009981933702753352,
+      "rouge_l": 0.0675,
+      "perplexity": 6.802890302874015
+    }
+  },
+  "cipher_04.txt": {
+    "decryption_only": {
+      "char_accuracy": 0.34040185353061897,
+      "word_accuracy": 0.05007450276129484,
+      "levenshtein": 6619,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5694214,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.005150706341352392,
+      "rouge_l": 0.0485,
+      "perplexity": 6.663205609606518
+    },
+    "decryption_plus_lm": {
+      "char_accuracy": 0.06610888685795147,
+      "word_accuracy": 0.05010341965173788,
+      "levenshtein": 6672,
+      "levenshtein_scope_chars": 10000,
+      "full_text_chars": 5693047,
+      "metric_scope_tokens": 2000,
+      "bleu": 0.00732616400619861,
+      "rouge_l": 0.054,
+      "perplexity": 6.663205609606518
+    }
+  }
+}

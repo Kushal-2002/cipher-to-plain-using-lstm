@@ -1,0 +1,56 @@
+seed: 42
+device: auto
+
+data:
+  plain_path: data/plain.txt
+  cipher_clean_path: data/cipher_00.txt
+  noise_files:
+    - data/cipher_01.txt
+    - data/cipher_02.txt
+    - data/cipher_03.txt
+    - data/cipher_04.txt
+
+decryption:
+  model_type: lstm
+  checkpoint_path: checkpoints/task1_lstm.pt
+  emb_dim: 128
+  hidden_size: 512
+  seq_len: 256
+
+lm:
+  type: bilstm
+  checkpoint_path: checkpoints/task2_bilstm.pt
+  emb_dim: 128
+  hidden_dim: 160
+  seq_len: 32
+  train_split: 0.9
+  min_freq: 3
+  max_vocab_size: 30000
+  lowercase: true
+  vocab_from_train_only: true
+
+evaluation:
+  max_levenshtein_chars: 10000
+  max_metric_tokens: 2000
+  perplexity_token_limit: 200
+  enable_rectification: true
+  rectification_token_limit: 50000
+  rectification_stride: 2
+  rectification_cache_size: 20000
+  rectification_min_confidence: 0.30
+  rectification_min_margin: 0.03
+  rectification_min_gain: 0.04
+  rectification_top_k: 6
+  rectification_edit_penalty: 0.75
+
+wandb:
+  enabled: true
+  project: inlp-assignment3
+  run_name: task3-bilstm
+  entity: null
+  mode: online
+
+outputs:
+  log_path: outputs/logs/task3_bilstm.log
+  result_txt_path: outputs/results/task3_bilstm.txt
+  metric_json_path: outputs/results/task3_bilstm_metrics.json

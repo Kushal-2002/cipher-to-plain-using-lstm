@@ -1,0 +1,31 @@
+[cipher_01.txt]
+baseline sample:
+The Fulton Nopooy Crand Jury said Friday an invesctcatioU on Frdeyabd jeaury dlapytr eewktegh viastyfe st cibitrot fdke hoa whiceecRhodiri tode thettThe jury durther said in twalend presrrrnonts gcht the Cilk Ntecutive wommcttee wraeh ano oaersil theett to tee toneeedt tfeeteee ofe seetis tnr teteei
+corrected sample:
+The Fulton Nopooy Crand Jury said Friday an invesctcatioU on Frdeyabd jeaury dlapytr eewktegh viastyfe st cibitrot fdke hoa whiceecRhodiri tode thettThe jury durther said in twalend presrrrnonts gcht the Cilk Ntecutive wommcttee wraeh ano oaersil theett to tee toneeedt tfeeteee ofe seetis tnr teteei
+baseline metrics: {'char_accuracy': 0.5117303283648981, 'word_accuracy': 0.21905709980206414, 'levenshtein': 5254, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5694214, 'metric_scope_tokens': 2000, 'bleu': 0.052740393526759716, 'rouge_l': 0.187, 'perplexity': 19.04406772681238}
+corrected metrics: {'char_accuracy': 0.07361605887542418, 'word_accuracy': 0.21910106434588922, 'levenshtein': 5287, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5693649, 'metric_scope_tokens': 2000, 'bleu': 0.05334611653278709, 'rouge_l': 0.1875, 'perplexity': 18.934672014154586}
+
+[cipher_02.txt]
+baseline sample:
+The Julton CtunsH Iarla Urrw mftW Wajyec ii ounbkdwuslldi lo ploffnee iugpeu ircUrnh lhizinBr walykmme ta agnmeonn emrm buB fhemesivytryng ffti phnouThe jury further said is tepmend presentoknts that mlw Citl Itecutive ComeMaall racce ece ykeudey voeaup hu trr toaeeent toVeusfy hhn fgiflb cfa britJy
+corrected sample:
+The Julton CtunsH Iarla Urrw mftW Wajyec ii ounbkdwuslldi lo ploffnee iugpeu ircUrnh lhizinBr walykmme ta agnmeonn emrm buB fhemesivytryng ffti phnouThe jury further said is tepmend presentoknts that mlw Citl Itecutive ComeMaall racce ece ykeudey voeaup hu trr toaeeent toVeusfy hhn fgiflb cfa britJy
+baseline metrics: {'char_accuracy': 0.4266599393700342, 'word_accuracy': 0.12271179505782533, 'levenshtein': 5979, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5694214, 'metric_scope_tokens': 2000, 'bleu': 0.01373767356725472, 'rouge_l': 0.101, 'perplexity': 18.984635233374977}
+corrected metrics: {'char_accuracy': 0.07034742731255252, 'word_accuracy': 0.12274043100675458, 'levenshtein': 5990, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5693968, 'metric_scope_tokens': 2000, 'bleu': 0.013766443721816724, 'rouge_l': 0.101, 'perplexity': 18.984635233374977}
+
+[cipher_03.txt]
+baseline sample:
+The FumazJ GapvLy Marnc texo pyrc Bdnmmt ob mwnvyictpytsf to NospSkom thaaLa sidnhuh rffpedtr uupurcsi ci rilopucb plyP fMy atosublenersar tanf famfbThe juey furtrar saye in tervBvi wayagimwdeRo klfs mtm Aetq JegshulBi BttLnakcy riscw uog buuunsw ghtigu Pc tat toeeiese totnretr thS wydmNo pgg fioras
+corrected sample:
+The FumazJ GapvLy Marnc texo pyrc Bdnmmt ob mwnvyictpytsf to NospSkom thaaLa sidnhuh rffpedtr uupurcsi ci rilopucb plyP fMy atosublenersar tanf famfbThe juey furtrar saye in tervBvi wayagimwdeRo klfs mtm Aetq JegshulBi BttLnakcy riscw uog buuunsw ghtigu Pc tat toeeiese totnretr thS wydmNo pgg fioras
+baseline metrics: {'char_accuracy': 0.37349597328094797, 'word_accuracy': 0.07481912121541263, 'levenshtein': 6456, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5694214, 'metric_scope_tokens': 2000, 'bleu': 0.009613275016459377, 'rouge_l': 0.0655, 'perplexity': 11.582687518793126}
+corrected metrics: {'char_accuracy': 0.06792443286981545, 'word_accuracy': 0.07482960914769246, 'levenshtein': 6460, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5694063, 'metric_scope_tokens': 2000, 'bleu': 0.009613275016459377, 'rouge_l': 0.0655, 'perplexity': 11.582687518793126}
+
+[cipher_04.txt]
+baseline sample:
+The Fklton Cpanty Sravd Jxcv ewai FsiydR ab beegsctgatemU ns Sleeyabd dncqry fglkytr pedcuOun sdadcnoi yv yyavbonm muEs mmi aRyntuahwdaFoz boSp phetUThe juNh ourkgob sLet ih tegdond prbsentmWrsu thas ahv Csta Niwgatiwb CocitsNat mKtoe uOu cyUwgte yeutii tp tee toneMoei eoeerhei aam thanes tnt aaeeJr
+corrected sample:
+The Fklton Cpanty Sravd Jxcv ewai FsiydR ab beegsctgatemU ns Sleeyabd dncqry fglkytr pedcuOun sdadcnoi yv yyavbonm muEs mmi aRyntuahwdaFoz boSp phetUThe juNh ourkgob sLet ih tegdond prbsentmWrsu thas ahv Csta Niwgatiwb CocitsNat mKtoe uOu cyUwgte yeutii tp tee toneMoei eoeerhei aam thanes tnt aaeeJr
+baseline metrics: {'char_accuracy': 0.34040185353061897, 'word_accuracy': 0.05007450276129484, 'levenshtein': 6619, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5694214, 'metric_scope_tokens': 2000, 'bleu': 0.005150706341352392, 'rouge_l': 0.0485, 'perplexity': 13.058561092793527}
+corrected metrics: {'char_accuracy': 0.06617505269550551, 'word_accuracy': 0.05007719434414335, 'levenshtein': 6634, 'levenshtein_scope_chars': 10000, 'full_text_chars': 5694034, 'metric_scope_tokens': 2000, 'bleu': 0.005496767461059048, 'rouge_l': 0.05000000000000001, 'perplexity': 13.058561092793527}

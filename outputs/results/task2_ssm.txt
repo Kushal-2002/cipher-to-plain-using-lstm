@@ -1,0 +1,9 @@
+[TARGET TOKENS]
+bosom and in his minds eye the clothes drop away and he sees her as she really is and that is the way i first saw her when my uncle brought her
+
+[PRED TOKENS]
+<unk> and <unk> the own of of <unk> was and from the was that <unk> a had had a the the a <unk> of am the the <unk> she father she her
+
+[METRICS]
+val_loss: 5.889269515721485
+perplexity: 361.1413798946508

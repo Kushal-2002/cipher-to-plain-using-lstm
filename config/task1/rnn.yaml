@@ -1,0 +1,37 @@
+seed: 42
+device: cpu
+
+data:
+  plain_path: data/plain.txt
+  cipher_path: data/cipher_00.txt
+  seq_len: 256
+  stride: 128  #50% overlap
+  train_split: 0.9
+
+model:
+  emb_dim: 128
+  hidden_size: 512
+  num_layers: 2
+  dropout: 0.1
+
+train:
+  batch_size: 64
+  epochs: 20
+  lr: 0.001
+  early_stop: 5
+evaluation:
+  max_levenshtein_chars: 20000
+
+wandb:
+  enabled: true
+  project: inlp-assignment3
+  run_name: task1-rnn
+  entity: null
+  mode: online
+
+outputs:
+  checkpoint_path: checkpoints/task1_rnn.pt
+  log_path: outputs/logs/task1_rnn.log
+  plot_path: outputs/plots/task1_rnn_loss.png
+  result_txt_path: outputs/results/task1_rnn.txt
+  metric_json_path: outputs/results/task1_rnn_metrics.json

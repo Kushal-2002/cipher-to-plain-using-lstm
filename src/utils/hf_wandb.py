@@ -5,8 +5,14 @@ import wandb
 from huggingface_hub import HfApi, hf_hub_download
 
 
-def init_wandb(project: str, config: dict, name: str | None = None) -> wandb.sdk.wandb_run.Run:
-    return wandb.init(project=project, config=config, name=name)
+def init_wandb(
+    project: str,
+    config: dict,
+    name: str | None = None,
+    entity: str | None = None,
+    mode: str | None = None,
+) -> wandb.sdk.wandb_run.Run:
+    return wandb.init(project=project, config=config, name=name, entity=entity, mode=mode)
 
 
 def log_wandb(metrics: dict, step: int | None = None) -> None:

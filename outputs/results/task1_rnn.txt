@@ -1,0 +1,12 @@
+[TARGET SAMPLE]
+The Fulton County Grand Jury said Friday an investigation of Atlantas recent primary election produced no evidence that any irregularities took placeThe jury further said in termend presentments that the City Executive Committee which had overall charge of the election deserves the praise and thanks of the City of Atlanta for the manner in which the election was conductedThe SeptemberOctober term jury had been charged by Fulton Superior Court Judge Durwood Pye to investigate reports of possible irregularities in the hardfought primary which was won by Mayornominate Ivan Allen JrOnly a relative handful of such reports was received the jury said considering the widespread interest in the election the number of voters and the size of this cityThe jury said it did find that many of Georgias re
+
+[PREDICTION SAMPLE]
+The Fulton County Grand Gury said Friday an investigation of Arlantas oecent orutlri oreteien aoeeeeee ah theeenee ande the toreeeeeeenenn anee theeeThe jury further said in termend presentments that the City Forcutive Coovitaee cicir aoo toreene thdeee to tee toeeenee aoeeeeen ahe toeeee tne toeeee to the Sort ae Sorteee and the seeeee to theee the toreeeee ane teeeeeeeeThe SeptemberWlealkr onty oskf rvk vfpn bykdewe mx Ceoifr Clynotes Sirye Cautt Mardire Pra bo toaeieiesee ooeeeee ao theeeeen andeenennennte to the soreeeenen oheeeee antee aoe toe so Soreenennensn More Sorte SaOnly a relative handful of such reports was received the wury said consifering the fioesiteio andeeeee an the soreenen the teeeee an theeee ahe toe toee to thee theeThe jury said it del tode thee toee ah Mortenen an
+
+[METRICS]
+char_accuracy: 0.6408610293125927
+word_accuracy: 0.44649457390009567
+levenshtein: 7477
+levenshtein_scope_chars: 20000
+full_text_chars: 5694208

@@ -1,0 +1,7 @@
+{
+  "char_accuracy": 0.6408610293125927,
+  "word_accuracy": 0.44649457390009567,
+  "levenshtein": 7477,
+  "levenshtein_scope_chars": 20000,
+  "full_text_chars": 5694208
+}
